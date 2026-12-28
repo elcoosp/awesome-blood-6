@@ -574,6 +574,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [marrow (codepawl)](https://github.com/codepawl/marrow) - Tensors, autograd, neural networks and tokenizers with a PyTorch-like API and `.pt2` loading.
 - [hemera](https://github.com/aahmed-se/hemera) - Tensor and autograd engine with a Python API and optional GPU backends.
 - [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) - Tensors, autograd and neural networks with arena memory and AVX2 kernels.
+- [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants.
 
 ### Data formats and text
 
@@ -610,6 +611,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [sera](https://github.com/m-srk/sera) - Derives serialization to JSON, MessagePack and CBOR from one type definition.
 - [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Localized plurals, numbers, currencies, dates and MessageFormat 2 messages.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Renders HTML and CSS to PDF from a command line or an import-free WebAssembly module. ([Site](https://ilyasakin.dev/bloodpdf/))
+- [fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language.
+- [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
 
 ### JavaScript packages built with Blood
 
@@ -634,6 +637,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-cli](https://github.com/aperturerobotics/blood-cli) - Nested commands, typed flags and shell completion, inspired by `urfave/cli`.
 - [clot (michidk)](https://github.com/michidk/clot) - Environment variables, config files and validation for the standard `cli` module.
 - [biopsy](https://github.com/rvcas/biopsy) - Error reports with source snippets and labels, inspired by miette.
+- [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner.
 
 ### Native and mobile UI
 
@@ -705,6 +709,9 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Reads environment variables with a `.env` fallback.
 - [blood-cron](https://github.com/R3DIANCE/blood-cron) - Cron expressions and a job queue that take the time from you instead of a clock. ([Site](https://r3diance.github.io/cells/p/@r3diance/cron))
 - [blood-conc](https://github.com/sourcegraph-community/blood-conc) - Bounded pools, parallel iteration and ordered callbacks, a port of the Go library conc.
+- [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff.
+- [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI.
+- [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
