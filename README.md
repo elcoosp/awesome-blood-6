@@ -405,6 +405,7 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [biopsy (AhmetSIRIM)](https://github.com/AhmetSIRIM/biopsy) - Inspects Android APK files and reports what changed between two builds, without Java.
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) - Checks and tests programs in a web page with the official compiler built as WebAssembly. ([Site](https://blood.school/try/))
 - [blood-bdd](https://github.com/donvargax/blood-bdd) - Turns Gherkin feature files into ordinary tests, run in process and against the built program.
+- [coag](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaigns with a persistent corpus, parallel runs and replayable failures.
 
 ### Build and release
 
@@ -493,6 +494,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-html-template](https://github.com/grierj/blood-html-template) - Context-aware templates modeled on Go's `html/template`.
 - [btmpl](https://github.com/Markgatcha/btmpl) - Jinja2-compatible templates as a library and a CLI.
 - [daywalker](https://github.com/knorthfield/daywalker) - HTML template language with components and typed properties.
+- [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 
 ### Networking and messaging
 
@@ -574,7 +576,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [marrow (codepawl)](https://github.com/codepawl/marrow) - Tensors, autograd, neural networks and tokenizers with a PyTorch-like API and `.pt2` loading.
 - [hemera](https://github.com/aahmed-se/hemera) - Tensor and autograd engine with a Python API and optional GPU backends.
 - [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) - Tensors, autograd and neural networks with arena memory and AVX2 kernels.
-- [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants.
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors.
+- [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index with HNSW, IVF, product quantization and filtered search.
 
 ### Data formats and text
 
@@ -611,8 +614,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [sera](https://github.com/m-srk/sera) - Derives serialization to JSON, MessagePack and CBOR from one type definition.
 - [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Localized plurals, numbers, currencies, dates and MessageFormat 2 messages.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - Renders HTML and CSS to PDF from a command line or an import-free WebAssembly module. ([Site](https://ilyasakin.dev/bloodpdf/))
-- [fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language.
-- [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
+- [fibrine](https://github.com/elcoosp/fibrine) - CRDT library with registers, sets, counters, collaborative text, undo and range sync.
+- [glotte](https://github.com/elcoosp/glotte) - Internationalization with CLDR locale data, MessageFormat 2, plurals, collation and date and number formatting.
 
 ### JavaScript packages built with Blood
 
@@ -637,7 +640,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-cli](https://github.com/aperturerobotics/blood-cli) - Nested commands, typed flags and shell completion, inspired by `urfave/cli`.
 - [clot (michidk)](https://github.com/michidk/clot) - Environment variables, config files and validation for the standard `cli` module.
 - [biopsy](https://github.com/rvcas/biopsy) - Error reports with source snippets and labels, inspired by miette.
-- [aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner.
+- [aorte](https://github.com/elcoosp/aorte) - Adds man pages, shell completions, config provenance and a fast argument scanner to `std.cli`.
 
 ### Native and mobile UI
 
@@ -661,6 +664,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Port of the HeroUI design system to the official `ui` package. ([Site](https://porabuild.com/bloodheroui))
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
+- [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
 
 ### Graphics and physics
 
@@ -709,9 +713,8 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - Reads environment variables with a `.env` fallback.
 - [blood-cron](https://github.com/R3DIANCE/blood-cron) - Cron expressions and a job queue that take the time from you instead of a clock. ([Site](https://r3diance.github.io/cells/p/@r3diance/cron))
 - [blood-conc](https://github.com/sourcegraph-community/blood-conc) - Bounded pools, parallel iteration and ordered callbacks, a port of the Go library conc.
-- [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff.
-- [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics for Blood: derive once, render terminal, JSON, logs and CI.
-- [coag](https://github.com/elcoosp/coag) - Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses.
+- [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine with memoized queries, dependency tracking and early cutoff.
+- [thrombin](https://github.com/elcoosp/thrombin) - Typed errors and diagnostics that render to the terminal, JSON, logs and CI.
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
